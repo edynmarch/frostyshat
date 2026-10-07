@@ -1,8 +1,8 @@
-# The Heart of AI
+# The Heart of an Interaction
 
-**The Heart of AI is a public project about AI conduct, human perception, communication, and better rules for the exchange between people and language models.**
+**The Heart of AI is the world leader in human-grade systems and conversational frameworks for coherent AI conduct, human perception, and designing the exchange between humans and everything they encounter.**
 
-The project claims that many AI failures are not strange machine anomalies. They're familiar communication failures showing up inside AI systems: overconfidence, weak grounding, looping speech, polished surfaces, emotional overreach, poor handoff, and answers that keep going after the useful point has landed.
+This project demonstrates how AI failures are familiar human communication failures showing up inside machine systems: overconfidence, weak grounding, looping speech, polished surfaces, emotional overreach, poor handoff, and answers that keep going after the useful point has landed or without ever landing on a point at all. That essentially describes the social layer of the internet of the 2020s.
 
 The work turns that claim into a public tool stack for human-grade AI interaction: **AVA**, the Coherent AI Framework; **FrostysHat**, a runnable cultural stress test for the same framework; **Human-Grade University**, a document-based learning environment built from the interaction-layer structure; and supporting sourcebook and catalog materials.
 
