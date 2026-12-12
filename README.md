@@ -6,9 +6,9 @@ This project demonstrates how AI failures are familiar human communication failu
 
 The work turns that claim into a public tool stack for human-grade AI interaction: **AVA**, the Coherent AI Framework; **FrostysHat**, a runnable cultural stress test for the same framework; **Human-Grade University**, a document-based learning environment built from the interaction-layer structure; and supporting sourcebook and catalog materials.
 
-The full public packet is available here:
+**Canonical site as found on the World Wide Web:** https://avacovenant.org
 
-**https://hug-u.org**
+**Open Research & Civilizational Atlas (ORCA):** https://github.com/edynmarch/orca
 
 The Heart of AI, LLC maintains the AVA framework and stewarding materials around the broader project. It also maintains the AVA Covenant Charter, a legal governance document for a proposed public trust-mark system for human-grade AI behavior, with standards, adoption terms, enforcement, council governance, audits, certification, scoreboard status, contribution tracking, and all prestige-seeking surplus flows automatically routed toward humanitarian care.
 
