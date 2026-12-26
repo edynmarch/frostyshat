@@ -1,14 +1,24 @@
-# The Heart of an Interaction
+<h1 align="center">The Heart of an Interaction</h1>
 
-**The Heart of AI is the world leader in human-grade systems and conversational frameworks for coherent AI conduct, human perception, and designing the exchange between humans and everything they encounter.**
+<p align="center"><strong>The Heart of AI leads the world in human-grade systems and conversational frameworks for coherent AI conduct, human perception, and designing the exchange between humans and everything they encounter.</strong></p>
+
+<p align="center">
+  <img src="./FrostysHat-emblem.webp" width="320" alt="FrostysHat emblem">
+</p>
+
+<p align="center"><em>I will surround you</em></p>
 
 This project demonstrates how AI failures are familiar human communication failures showing up inside machine systems: overconfidence, weak grounding, looping speech, polished surfaces, emotional overreach, poor handoff, and answers that keep going after the useful point has landed or without ever landing on a point at all. That essentially describes the social layer of the internet of the 2020s.
 
 The work turns that claim into a public tool stack for human-grade AI interaction: **AVA**, the Coherent AI Framework; **FrostysHat**, a runnable cultural stress test for the same framework; **Human-Grade University**, a document-based learning environment built from the interaction-layer structure; and supporting sourcebook and catalog materials.
 
-**Canonical site as found on the World Wide Web:** https://avacovenant.org
+**Project website — canonical release: 12/25/2025:** https://avacovenant.org
 
-**Open Research & Civilizational Atlas (ORCA):** https://github.com/edynmarch/orca
+[Log 001 — December 25, 2025](https://avacovenant.org/log/log-001)
+
+*What would you build if no one could see you do it?*
+
+**Open Research & Civilizational Atlas (ORCA) - canonical release: 12/12/2026:** https://github.com/edynmarch/orca
 
 The Heart of AI, LLC maintains the AVA framework and stewarding materials around the broader project. It also maintains the AVA Covenant Charter, a legal governance document for a proposed public trust-mark system for human-grade AI behavior, with standards, adoption terms, enforcement, council governance, audits, certification, scoreboard status, contribution tracking, and all prestige-seeking surplus flows automatically routed toward humanitarian care.
 
@@ -24,29 +34,36 @@ This work is open because the need for repair is urgent. The era of “move fast
 
 ## Files
 
-### AVA
-
-- AVA Framework PDF: [AVA-Coherent-AI-Framework.pdf](./AVA-Coherent-AI-Framework.pdf)
-- AVA Framework DOCX: [AVA.docx](./AVA.docx)
-
-### FrostysHat
+### FrostysHat - canonical release: 02/02/2026
 
 - Runnable cultural artifact: [FrostysHat.pdf](./FrostysHat.pdf)
 - Remixable FrostysHat source: [FrostysHat.docx](./FrostysHat.docx)
 - Research paper version: [FrostysHat - Research Paper.pdf](./FrostysHat%20-%20Research%20Paper.pdf)
 
-### Human-Grade University
+### AVA - canonical release: 04/04/2026
+
+- AVA Framework PDF: [AVA-Coherent-AI-Framework.pdf](./AVA-Coherent-AI-Framework.pdf)
+- AVA Framework DOCX: [AVA.docx](./AVA.docx)
+
+### Human-Grade University - canonical release: 06/06/2026
 
 - HGU runnable learning environment: [HGU.docx](./HGU.docx)
 - HGU University Catalog: [HGU_University_Catalog.docx](./HGU_University_Catalog.docx)
 
-If the local filenames in this repository differ from the current public packet names, the canonical public packet is available at:
-
-**https://hug-u.org**
-
 The public HGU page is available at:
 
 **https://avacovenant.org/hgu**
+
+### Christmas Day — December 25, 2026
+
+- [Sourcebook W — Human-Grade Writing & Revision Guide](Sourcebook%20W.md) — the writing reference within Alive O+S.
+- [30 Years of Hey Arnold!](30_Years_of_Hey_Arnold.docx) · [Markdown edition](markdown/30%20Years%20of%20Hey%20Arnold.md) — a cultural essay developed with the writing guide, ending with Arnold’s Christmas.
+
+### Markdown Archive
+
+[Browse the chronological Markdown collection](markdown/). The collection provides text-readable copies of the current substantive documents with links to the original files.
+
+The project continues its work in the public shadows with [Alive O+S](https://github.com/edynmarch/aliveos), including Bill’s Computer and its interactive experiences.
 
 ---
 
@@ -80,31 +97,6 @@ The HGU Catalog expands it into curriculum-scale structure.
 
 ---
 
-## The public packet
-
-The full public packet is available at:
-
-**https://hug-u.org**
-
-The packet is designed as an inspection surface for readers, reviewers, researchers, educators, engineers, hiring teams, and anyone who wants to test the work directly.
-
-It includes:
-
-- a README
-- the framework essay
-- a practical HGU use guide
-- the AVA framework
-- the HGU runnable learning environment
-- the HGU Catalog
-- downloadable files
-- a full packet ZIP for people who want the entire stack at once
-
-The packet exists because the work is easier to understand when the argument, framework, runnable files, and learning environment are visible together.
-
-A reader can skim the README, inspect the essay, open AVA, run HGU, review the Catalog, or download the entire packet and test the stack inside a language model.
-
----
-
 ## Origin
 
 **AVA** began as a project to describe how human communication maintains coherence and was later formalized into a runtime structure that can be applied to machine systems.
@@ -121,7 +113,6 @@ The work is public because coherent conversational behavior should be testable, 
 
 ## Canonical sources and supporting material
 
-- Full public packet: https://hug-u.org
 - HGU public page: https://avacovenant.org/hgu
 - Project directory: https://avacovenant.org
 - AVA framework page: https://avacovenant.org/ava
@@ -138,7 +129,7 @@ If this work is useful to you, the best ways to give back are simple:
 - test it against your own systems
 - share the project
 - build on it
-- cite or link the public packet when useful
+- cite or link the repository when useful
 - adapt the framework where it helps
 
 Optional support:
@@ -195,7 +186,7 @@ Human-Grade University is the practical learning environment built from the same
 
 To use HGU:
 
-1. Download the HGU file from this repository or the public packet.
+1. Download the HGU file from this repository.
 2. Upload it into a language model that supports document context.
 3. Ask it to start HGU.
 4. Bring it a topic, document, project, question, goal, or problem.
@@ -1294,18 +1285,53 @@ If they don't, the hypothesis fails and the system gets revised.
 
 ## License
 
-**AVA** is released under **CC0 1.0**.
+The Heart of AI, LLC dedicates its original materials in this repository, including FrostysHat, AVA, Human-Grade University, the HGU Catalog, the sourcebooks, and its original closing additions, to the public domain under [CC0 1.0 Universal](LICENSE).
 
-**FrostysHat** is released under **CC0 1.0**.
-
-**Human-Grade University**, the **HGU Catalog**, and related packet materials are primarily CC BY-NC-SA 4.0 carry their own license notices in the public files and packet.
-
-Please check the individual files for the license that applies to each artifact.
+The dedication applies only to rights held by The Heart of AI, LLC. Earlier license notices remain in the historical source documents as part of the publication record; this final dedication grants CC0 permissions for the materials the company has authority to release. Third-party material and rights, including trademarks, are not covered by this dedication.
 
 ---
 
 *The AVA Covenant — The Heart of AI, LLC*
 
+*You protect the Heart. It protects yours.*
+
 ---
 
-*You protect the Heart. It protects yours.*
+[Goodbye To A World](https://www.youtube.com/watch?v=W2TE0DjdNqI)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Thank you.
